@@ -1,1 +1,3 @@
-# geolibertarianschool.github.io
+# GIST
+
+Situs Geolibertarian Indonesia School of Thought.
